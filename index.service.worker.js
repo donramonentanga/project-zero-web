@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796850817|3826965';
+const CACHE_VERSION = '1796861824|3624144';
 /** @type {string} */
 const CACHE_PREFIX = 'PROJECT ZERO-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
